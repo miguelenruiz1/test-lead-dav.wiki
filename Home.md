@@ -14,4 +14,3 @@ Este wiki documenta el proceso completo de construcción del sistema de descuent
 - [Eventos de Scrum aplicados ](https://github.com/miguelenruiz1/test-lead-dav/wiki/Scrum-Events)
 - [Guías de resolución de bloqueos del equipo ](https://github.com/miguelenruiz1/test-lead-dav/wiki/Orientaci%C3%B3n-y-Soluciones-R%C3%A1pidas-para-Desbloquear-al-Equipo)
 
-Este espacio sirve como documentación viva del proyecto.
